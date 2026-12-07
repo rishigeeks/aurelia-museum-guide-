@@ -1,41 +1,94 @@
-# Aurelia Interactive Museum Guide (Next.js + React, JavaScript Only)
+# Aurelia — Interactive Museum Guide
 
-A simple, presentation-ready museum guide built strictly within the **INT252 (Web App Development with ReactJS)** and **INT257 (Modern Web Application Development with Next.js)** syllabi using **JavaScript only** (no TypeScript).
+A mobile-first web companion for museum visitors. Point a smartphone camera at supported exhibits to unlock historical context, timelines, spoken audio narration, visitor reflections, and interactive 3D reconstructions.
+
+Built with **Next.js (App Router)**, **React**, **JavaScript**, **Tailwind CSS**, **Zustand**, and **Zod**.
+
+---
 
 ## Features
-- **Smartphone Camera Scanner (`/scan`)**: Uses the browser `getUserMedia` camera API via a custom `useCamera` hook (`useEffect` stream cleanup), optional `BarcodeDetector` QR scanning, exhibit plaque code lookup (`EX-101` to `EX-105`), and one-tap Demo Targets for presentations.
-- **Interactive Exhibit Guide (`/exhibits/[id]`)**:
-  - Historical explanations, artifact highlights, and timeline
-  - Spoken Audio Narration Guide (`useSpeechGuide` custom hook using Web Speech API) + transcript
-  - Optional 3D Reconstruction (`Exhibit3DViewer`) lazy-loaded with `next/dynamic`
-  - Visitor Notes form validated with **Zod** and saved via a **Next.js Server Action**
-- **Collection Directory (`/exhibits`)**: Filter by era and search exhibits using `useMemo` and `useCallback`.
-- **Personal Tour (`/tour`)**: Global state managed with **Zustand** (`localStorage` persistence) for bookmarks and visited progress.
-- **Protected Curator Portal (`/curator` & `/login`)**: Cookie-based session authentication, Zod validation, and REST Route Handlers (`/api/exhibits`, `/api/exhibits/[id]`) to add or remove supported exhibits.
-- **Accessibility Toggle**: Global text size preference managed with React **Context API** (`useContext`).
 
-## Running Locally
-```bash
-cd museum-guide
-npm install
-npm run dev
+- **Smartphone Camera Scanner (`/scan`)**
+  - Live rear-camera viewfinder powered by the browser `getUserMedia` API with automatic stream cleanup.
+  - Supports native `BarcodeDetector` QR scanning when available, quick exhibit plaque code lookup (`EX-101` – `EX-105`), and interactive target selection.
+- **Interactive Exhibit Guide (`/exhibits/[id]`)**
+  - **History & Timeline:** Rich historical background, key artifact highlights, and chronological milestones.
+  - **Audio Narration:** Spoken audio guide powered by the Web Speech API with a toggleable transcript.
+  - **3D Reconstruction:** Lazy-loaded interactive `<canvas>` 3D wireframe viewer with pointer drag-to-rotate, zoom controls, and auto-spin.
+  - **Visitor Notes:** Validated feedback form backed by Next.js Server Actions.
+- **Exhibit Directory (`/exhibits`)**
+  - Instant search by title, origin, or exhibit code, combined with historical era filters.
+- **Personal Tour Tracker (`/tour`)**
+  - Bookmark exhibits and track tour completion progress across sessions using `localStorage`-persisted state.
+- **Accessible Reading Mode**
+  - Global text-size toggle (`A+` / `A-`) available in the navigation bar.
+- **Curator Admin Portal (`/curator`)**
+  - Cookie-authenticated dashboard allowing curators to publish new supported exhibits or remove existing ones via REST API routes.
+
+---
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router, Server Components, Route Handlers, Server Actions)
+- **UI & Styling:** React 19, Tailwind CSS
+- **State Management:** Zustand (persisted tour state) & React Context API (accessibility settings)
+- **Validation:** Zod
+- **Language:** JavaScript (ES6+)
+
+---
+
+## Project Structure
+
+```text
+museum-guide/
+├── app/
+│   ├── api/                # REST Route Handlers (exhibits & curator auth)
+│   ├── curator/            # Protected curator dashboard
+│   ├── exhibits/[id]/      # Dynamic exhibit guide & 3D view
+│   ├── login/              # Curator sign-in page
+│   ├── scan/               # Smartphone camera scanner
+│   ├── tour/               # Saved bookmarks & visit progress
+│   ├── actions.js          # Next.js Server Actions
+│   └── page.js             # Museum home page
+├── components/             # Reusable UI, 3D viewer, audio & camera components
+├── context/                # Accessibility Context provider
+├── data/                   # Exhibit catalog & visitor notes JSON store
+├── hooks/                  # Custom hooks (useCamera, useSpeechGuide)
+├── lib/                    # Auth helpers, data store & pure utilities
+├── public/images/exhibits/ # Exhibit SVG illustrations
+├── schemas/                # Zod validation schemas
+└── store/                  # Zustand global tour store
 ```
-Open `http://localhost:3000`.
 
-- **Curator Login**: `curator@museum.edu` / `curator123` (configured in `.env.local`)
-- **Sample Exhibit Codes**: `EX-101` through `EX-105`
+---
 
-## Syllabus Mapping (For Presentation)
-| Syllabus Topic | Implementation |
-| --- | --- |
-| INT252 Unit I: ES6+ & Immutability | `lib/utils.js` (arrow functions, destructuring, `.map`, `.filter`, spread) |
-| INT252 Unit II: Components & Tailwind CSS | `components/Navbar.jsx`, `components/ExhibitCard.jsx` |
-| INT252 Unit III: Hooks, Cleanup, Memo, Context | `hooks/useCamera.js`, `hooks/useSpeechGuide.js`, `components/ExhibitCatalogClient.jsx`, `context/AccessibilityContext.jsx` |
-| INT252 Unit IV: Controlled Forms & Zod | `schemas/exhibitSchema.js`, `components/ExhibitDetailClient.jsx`, `app/login/page.js` |
-| INT252 Unit V: Fetch API & States | `app/tour/page.js`, `components/CameraScanner.jsx` |
-| INT252 Unit VI: Zustand Global State | `store/useTourStore.js` |
-| INT257 Unit I: App Router, Dynamic Routes, Loading/Error | `app/layout.js`, `app/exhibits/[id]/page.js`, `app/loading.js`, `app/error.js` |
-| INT257 Unit II: Server & Client Components, Revalidation | `app/page.js`, `app/exhibits/page.js`, `app/actions.js` |
-| INT257 Unit III: Route Handlers & Server Actions | `app/api/exhibits/route.js`, `app/api/exhibits/[id]/route.js`, `app/actions.js` |
-| INT257 Unit IV: Auth, Protected Routes, Env Vars | `lib/auth.js`, `app/curator/page.js`, `.env.local` |
-| INT257 Unit V: `next/image`, Metadata API, Lazy Loading | `app/exhibits/[id]/page.js`, `components/ExhibitDetailClient.jsx` (`next/dynamic`) |
+## Getting Started
+
+1. **Clone the repository and install dependencies:**
+   ```bash
+   git clone https://github.com/rishigeeks/aurelia-museum-guide-.git
+   cd aurelia-museum-guide-
+   npm install
+   ```
+
+2. **Configure environment variables:**
+   Copy `.env.example` to `.env.local` (or customize the values):
+   ```env
+   NEXT_PUBLIC_MUSEUM_NAME=Aurelia Interactive Museum Guide
+   CURATOR_EMAIL=curator@museum.edu
+   CURATOR_PASSWORD=curator123
+   SESSION_SECRET=aurelia-museum-session-key
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## Demo Reference
+
+- **Supported Exhibit Codes:** `EX-101`, `EX-102`, `EX-103`, `EX-104`, `EX-105`
+- **Curator Login (`/login`):** `curator@museum.edu` / `curator123`
