@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#1e1b18"/>
+  <radialGradient id="glow2" cx="50%" cy="45%" r="55%">
+    <stop offset="0%" stop-color="#ea580c" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#1e1b18" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="400" height="300" fill="url(#glow2)"/>
+  <!-- Pedestal -->
+  <rect x="130" y="246" width="140" height="22" rx="4" fill="#57534e"/>
+  <!-- Warrior Torso & Armor -->
+  <path d="M150 246 L158 135 Q200 120 242 135 L250 246 Z" fill="#9a6b4c" stroke="#d6b49c" stroke-width="2"/>
+  <!-- Armor plates -->
+  <g stroke="#5c3a24" stroke-width="2">
+    <line x1="162" y1="158" x2="238" y2="158"/>
+    <line x1="160" y1="178" x2="240" y2="178"/>
+    <line x1="158" y1="198" x2="242" y2="198"/>
+    <line x1="200" y1="138" x2="200" y2="216"/>
+  </g>
+  <!-- Head & Topknot -->
+  <ellipse cx="200" cy="96" rx="26" ry="32" fill="#b07d5b" stroke="#d6b49c" stroke-width="2"/>
+  <rect x="192" y="54" width="16" height="14" rx="4" fill="#7c4f33"/>
+  <!-- Facial details -->
+  <line x1="188" y1="92" x2="195" y2="92" stroke="#3f2718" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="205" y1="92" x2="212" y2="92" stroke="#3f2718" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M193 110 Q200 106 207 110" stroke="#3f2718" stroke-width="2" fill="none"/>
+</svg>

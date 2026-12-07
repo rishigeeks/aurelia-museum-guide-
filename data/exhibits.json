@@ -1,0 +1,152 @@
+{
+  "exhibits": [
+    {
+      "id": "rosetta-stone",
+      "code": "EX-101",
+      "title": "The Rosetta Stone",
+      "era": "Ancient Egypt",
+      "year": "196 BCE",
+      "origin": "Memphis, Egypt",
+      "galleryRoom": "Hall 1 - Ancient Scripts",
+      "image": "/images/exhibits/rosetta-stone.svg",
+      "summary": "A granodiorite stele inscribed with the same decree in three scripts, unlocking Egyptian hieroglyphs.",
+      "historicalContext": "Carved in 196 BCE during the reign of King Ptolemy V, the Rosetta Stone displays a royal decree in three writing systems: Egyptian hieroglyphs for priests, Demotic script for daily use, and Ancient Greek for the ruling Macedonian administration. Because scholars already understood Ancient Greek, Jean-Francois Champollion used this stone in 1822 to finally decipher hieroglyphs.",
+      "audioTranscript": "Welcome to the Rosetta Stone, created in 196 BCE. Notice the three horizontal bands carved into the dark stone. At the top are sacred hieroglyphs, in the middle is everyday Demotic script, and at the bottom is Ancient Greek. Comparing all three allowed historians to read ancient Egyptian monuments for the first time in over a thousand years.",
+      "highlights": [
+        "Top band: 14 lines of Egyptian Hieroglyphs",
+        "Middle band: 32 lines of Demotic script",
+        "Bottom band: 54 lines of Ancient Greek",
+        "Weight: Approximately 760 kilograms of granodiorite"
+      ],
+      "timeline": [
+        { "year": "196 BCE", "event": "Decree of Memphis carved onto the stone stele." },
+        { "year": "1799 CE", "event": "Rediscovered near Rashid (Rosetta) in the Nile Delta." },
+        { "year": "1822 CE", "event": "Jean-Francois Champollion deciphers the hieroglyphs." }
+      ],
+      "modelType": "stele",
+      "has3D": true
+    },
+    {
+      "id": "terracotta-warrior",
+      "code": "EX-102",
+      "title": "Qin Terracotta Warrior",
+      "era": "Imperial China",
+      "year": "210 BCE",
+      "origin": "Xi'an, Shaanxi, China",
+      "galleryRoom": "Hall 2 - Eastern Dynasties",
+      "image": "/images/exhibits/terracotta-warrior.svg",
+      "summary": "A life-sized clay soldier crafted to guard China's first emperor, Qin Shi Huang, in the afterlife.",
+      "historicalContext": "Over 8,000 life-sized terracotta soldiers were sculpted and buried near the mausoleum of Emperor Qin Shi Huang around 210 BCE. Remarkably, each warrior has unique facial features, hairstyles, and armor plates indicating rank. Originally painted in bright mineral pigments, the sculptures were assembled from modular clay molds and fired in giant kilns.",
+      "audioTranscript": "Standing before you is a Qin Dynasty Terracotta Warrior from 210 BCE. Artisans assembled each statue from separate clay molds for the torso, arms, and head, then hand-carved individual facial expressions so no two soldiers look alike.",
+      "highlights": [
+        "Constructed using modular clay molds and hand-finished details",
+        "Armor plates indicate infantry officer rank",
+        "Originally painted in vivid lacquer pigments",
+        "Part of an 8,000-figure subterranean army"
+      ],
+      "timeline": [
+        { "year": "221 BCE", "event": "Qin Shi Huang unifies China as its first emperor." },
+        { "year": "210 BCE", "event": "Terracotta Army buried to guard the imperial tomb." },
+        { "year": "1974 CE", "event": "Discovered by local farmers digging a well near Xi'an." }
+      ],
+      "modelType": "pillar",
+      "has3D": true
+    },
+    {
+      "id": "antikythera-mechanism",
+      "code": "EX-103",
+      "title": "Antikythera Mechanism",
+      "era": "Ancient Greece",
+      "year": "100 BCE",
+      "origin": "Rhodes / Antikythera, Greece",
+      "galleryRoom": "Hall 3 - Early Engineering",
+      "image": "/images/exhibits/antikythera-mechanism.svg",
+      "summary": "The world's oldest known analog computer, built from bronze gears to predict astronomical cycles.",
+      "historicalContext": "Recovered from an ancient Roman-era shipwreck off the island of Antikythera in 1901, this hand-powered bronze device contained at least 30 precision-cut interlocking gears. By turning a side crank, ancient astronomers could calculate solar eclipses, lunar phases, planetary motions, and the four-year Olympic Games cycle decades in advance.",
+      "audioTranscript": "You are viewing the Antikythera Mechanism, an astonishing 2,100-year-old analog computer. Inside its wooden housing, dozens of triangular-toothed bronze gears modeled the orbits of the Sun and Moon with remarkable mathematical accuracy.",
+      "highlights": [
+        "At least 30 interlocking bronze spur gears",
+        "Predicted solar and lunar eclipses using the Saros cycle",
+        "Tracked the 4-year Panhellenic Olympic Games calendar",
+        "Complex epicyclic gearing not seen again for 1,400 years"
+      ],
+      "timeline": [
+        { "year": "100 BCE", "event": "Crafted by Hellenistic astronomers and metalworkers." },
+        { "year": "60 BCE", "event": "Lost at sea aboard a cargo ship near Antikythera." },
+        { "year": "1901 CE", "event": "Recovered by sponge divers; studied with X-ray imaging." }
+      ],
+      "modelType": "astrolabe",
+      "has3D": true
+    },
+    {
+      "id": "greek-amphora",
+      "code": "EX-104",
+      "title": "Athenian Red-Figure Amphora",
+      "era": "Ancient Greece",
+      "year": "480 BCE",
+      "origin": "Athens, Greece",
+      "galleryRoom": "Hall 4 - Classical Pottery",
+      "image": "/images/exhibits/greek-amphora.svg",
+      "summary": "A two-handled ceramic storage vessel depicting classical Athenian athletes and mythology.",
+      "historicalContext": "In Classical Athens, terracotta amphorae served as everyday containers for olive oil, wine, and grain, as well as prestigious trophies during athletic festivals. Painters used the red-figure technique—painting the background with glossy black slip so the natural terracotta clay figures stood out in lifelike anatomical detail.",
+      "audioTranscript": "This Athenian amphora dates back to 480 BCE. Look closely at the painted figures: instead of painting dark figures on clay, the artist painted the dark background around the figures, allowing fine brush lines for muscles and drapery.",
+      "highlights": [
+        "Twin curved handles designed for balanced pouring",
+        "Crafted on a potter's wheel in joined clay sections",
+        "Red-figure firing technique using iron-rich clay slip",
+        "Used for storing prized olive oil and festival wine"
+      ],
+      "timeline": [
+        { "year": "530 BCE", "event": "Red-figure pottery style emerges in Athens." },
+        { "year": "480 BCE", "event": "Vessel thrown, painted, and kiln-fired in Kerameikos." },
+        { "year": "1885 CE", "event": "Excavated and conserved for museum display." }
+      ],
+      "modelType": "amphora",
+      "has3D": true
+    },
+    {
+      "id": "giza-pyramidion",
+      "code": "EX-105",
+      "title": "Limestone Pyramidion Capstone",
+      "era": "Ancient Egypt",
+      "year": "2560 BCE",
+      "origin": "Giza Plateau, Egypt",
+      "galleryRoom": "Hall 1 - Ancient Scripts",
+      "image": "/images/exhibits/giza-pyramidion.svg",
+      "summary": "A sacred pyramidal capstone representing the sun's rays, crowning royal Egyptian monuments.",
+      "historicalContext": "Known in ancient Egyptian as the benbenet, the pyramidion was the topmost stone placed at the apex of a pyramid or obelisk. Typically carved from fine white Tura limestone or dark granite and often sheathed in gold or electrum, it reflected the first light of dawn to symbolize the sun god Ra.",
+      "audioTranscript": "This limestone pyramidion demonstrates how Old Kingdom architects crowned their monuments. Often plated in shining electrum—a mix of gold and silver—these capstones caught the sunrise high above the desert floor.",
+      "highlights": [
+        "Four sloped faces aligned to cardinal directions",
+        "Carved from fine-grained Tura limestone",
+        "Apex originally clad in reflective electrum alloy",
+        "Symbolized the Benben mound of creation"
+      ],
+      "timeline": [
+        { "year": "2560 BCE", "event": "Old Kingdom pyramid construction peaks at Giza." },
+        { "year": "1500 BCE", "event": "Pyramidion style adapted for New Kingdom obelisks." },
+        { "year": "1924 CE", "event": "Documented by archaeological survey teams." }
+      ],
+      "modelType": "pyramid",
+      "has3D": true
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "exhibitId": "rosetta-stone",
+      "visitorName": "Ananya Sharma",
+      "rating": 5,
+      "comment": "The audio guide and 3D rotation made it so easy to understand the three scripts!",
+      "createdAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "note-2",
+      "exhibitId": "antikythera-mechanism",
+      "visitorName": "Rohan Verma",
+      "rating": 5,
+      "comment": "Amazing that ancient engineers built a gear-based computer over 2,000 years ago.",
+      "createdAt": "2026-11-22T14:15:00.000Z"
+    }
+  ]
+}

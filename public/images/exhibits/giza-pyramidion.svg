@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#18181b"/>
+  <radialGradient id="glow5" cx="50%" cy="45%" r="55%">
+    <stop offset="0%" stop-color="#eab308" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#18181b" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="400" height="300" fill="url(#glow5)"/>
+  <!-- Golden tip -->
+  <polygon points="200,52 174,100 226,100" fill="#facc15" stroke="#fef08a" stroke-width="2"/>
+  <!-- Left face -->
+  <polygon points="174,100 200,100 200,242 98,224" fill="#d6c5a3" stroke="#a89878" stroke-width="2"/>
+  <!-- Right shaded face -->
+  <polygon points="200,100 226,100 302,224 200,242" fill="#a89878" stroke="#786b52" stroke-width="2"/>
+  <!-- Stone masonry lines -->
+  <line x1="140" y1="158" x2="200" y2="168" stroke="#786b52" stroke-width="1.5"/>
+  <line x1="200" y1="168" x2="260" y2="158" stroke="#574d3b" stroke-width="1.5"/>
+  <line x1="118" y1="194" x2="200" y2="208" stroke="#786b52" stroke-width="1.5"/>
+  <line x1="200" y1="208" x2="282" y2="194" stroke="#574d3b" stroke-width="1.5"/>
+</svg>

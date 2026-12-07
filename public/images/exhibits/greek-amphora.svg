@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#1c1411"/>
+  <radialGradient id="glow4" cx="50%" cy="50%" r="55%">
+    <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#1c1411" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="400" height="300" fill="url(#glow4)"/>
+  <!-- Handles -->
+  <path d="M168 85 C120 85, 118 150, 148 165" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+  <path d="M232 85 C280 85, 282 150, 252 165" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+  <!-- Amphora silhouette -->
+  <path d="M166 56 L234 56 L224 96 C262 125, 266 190, 224 236 L236 258 L164 258 L176 236 C134 190, 138 125, 176 96 Z" fill="#b45309" stroke="#fcd34d" stroke-width="2"/>
+  <!-- Black figure frieze -->
+  <rect x="148" y="138" width="104" height="46" rx="4" fill="#1c1917" fill-opacity="0.85"/>
+  <path d="M166 178 L175 152 L184 178 M200 178 L200 148 M216 178 L225 152 L234 178" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+  <!-- Rim -->
+  <rect x="158" y="48" width="84" height="12" rx="4" fill="#d97706"/>
+</svg>
